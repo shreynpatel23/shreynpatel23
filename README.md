@@ -1,54 +1,39 @@
-<!--
-**shreynpatel23/shreynpatel23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Shrey Patel
 
-Here are some ideas to get you started:
+Engineering Manager at Oro Money, based in Gandhinagar, India. I have about 7 years of experience building web products, mostly with React, Next.js and TypeScript, and full stack when the work needs it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I now lead an 18-person team across frontend, backend, mobile and DevOps. Before that I owned all of Oro's frontend: five internal web apps and four public websites.
 
-# Shrey Patel - Senior Frontend Engineer
+## What I've been working on
 
-## About Me
+- **Ringmaster.** A calling platform used by 120 callers to work through 8M+ leads. I built the frontend and part of the backend, including real-time call events from telephony webhooks to the caller's screen over sockets.
+- **Admin consolidation.** Merged three separate admin and ledger apps (plain JS, CRA + TypeScript, and a former Vue app) into one Next.js app with SSR, in two weeks.
+- **Agent workflow for engineers.** Claude-based agents and skills my whole team uses: a TDD agent that writes test cases from the ticket, a Figma-to-UI agent that reuses our component library, an API-integration agent, and a production-support skill. Shared through one context repo.
+- **[Surfacemap](https://surfacemap.cc).** Measures how Claude, GPT, Gemini and Perplexity perceive a brand: 80 LLM calls per run, scored 0 to 100, with timeline and heatmap dashboards. Built as the sole engineer, with background jobs on Upstash Workflow and Stripe billing.
 
-Hello! I'm Shrey Patel, a passionate Senior Frontend Engineer with 7 years of experience in the field. I have a strong background in developing web applications using various technologies and frameworks, including React JS, Next JS, Express JS, Node JS, MongoDB, Tailwind CSS, CSS 3, HTML 5, and Bootstrap.
+## Earlier work
 
-## Experience
+- **CC Marketing Group** (Toronto, contract): sole engineer on three SaaS products: Surfacemap, Rategate (QR-based review collection that publishes to Google and Facebook) and Awayme (calendar filling through the Google Calendar and Microsoft Graph APIs).
+- **Humber Research & Innovation** (Toronto): led frontend for a LEGO smart-city research platform, with React dashboards tracking cars in real time over WebSockets.
+- **Oro Money** (Chennai, first stint): one of the first in-house engineers. Migrated the loan ledger from Vue to React + TypeScript and built the component library later apps used.
+- **Zoop.one**: employee #5 and first frontend engineer. Rebuilt the customer and admin portals from Angular to React; the admin served 200+ companies.
+- **life.ai**: built an Angular component library, published on npm as [`@lifeai/la-ngx-library`](https://www.npmjs.com/package/@lifeai/la-ngx-library).
 
-- **Senior Frontend Engineer**
-  - *Company:* Oro Money
-  - *Duration:* April 2022 - August 2023
-  - *Responsibilities:*
-    - Designed and developed complex user interfaces for the company's web applications.
-    - Collaborated with the backend team to create seamless and efficient front-to-back-end integrations.
-    - Conducted code reviews, ensuring code quality and adherence to best practices.
-    - Worked closely with product managers and designers to translate requirements into functional web solutions.
+## Stack
 
-## Skills
+- **Frontend:** React, Next.js, TypeScript, Redux, Tailwind CSS, Material UI
+- **Backend:** Node.js, Express, PostgreSQL, MongoDB, REST APIs, Stripe, Upstash QStash
+- **AI:** Claude, GPT, Gemini and Perplexity APIs; agents and skills for engineering teams
+- **Testing and delivery:** Jest, React Testing Library, GitHub Actions, Vercel
 
-- **Programming Languages:** JavaScript, HTML, CSS
-- **Frontend Frameworks:** React JS, Next JS, Angular 11, Vue JS
-- **Backend Technologies:** Express JS, Node JS
-- **Databases:** MongoDB
-- **CSS Frameworks:** Tailwind CSS, Bootstrap
+## Education
 
-## Projects
-
-- Quizwise
-  - An application where students can find the past years' papers of international boards. They can download the papers or they can create a practice test and perform the test in test conditions. Please check out on [Quizwise](https://quizwise.ai/)
-- Murf
-  - A discussion forum where other people can post their questions and answers. People can vote on the answers, comment on them, reply on comments, and rate on comments as well
+- Post-graduate certificates in Web Development and in AI with Machine Learning, Humber College, Toronto
+- B.Tech in Information Technology, SRM University, Chennai
 
 ## Contact
 
+- Website: [shreynpatel.com](https://shreynpatel.com)
 - [LinkedIn](https://www.linkedin.com/in/shrey-patel-573087189/)
-- [Github](https://github.com/shreynpatel23)
-- [UI/UX Portfolio](https://shrey-portfolio.notion.site/shrey-portfolio/Hi-I-m-Shrey-d9311db22d114928b1f43dcfe8db6f35)
 
-Feel free to reach out if you'd like to connect or discuss a potential collaboration. I'm always excited to take on new challenges and work on innovative projects.
+I'm always happy to talk about frontend architecture, AI-assisted engineering, or what you're building.
