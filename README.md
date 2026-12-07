@@ -2,33 +2,45 @@
 
 Engineering Manager at Oro Money, based in Gandhinagar, India. I have about 7 years of experience building web products, mostly with React, Next.js and TypeScript, and full stack when the work needs it.
 
-I now lead an 18-person team across frontend, backend, mobile and DevOps. Before that I owned all of Oro's frontend: five internal web apps and four public websites.
+## What I do now
 
-## What I've been working on
+- **Lead an 18-person team** across frontend, backend, mobile and DevOps. I make the architecture decisions and prioritise the features that come from the product team: I sit with product, take the tickets and pass them on to the engineers who build them.
+- **Main engineering point of contact** for Oro's other teams: Loan Ops, Lending Partnerships, Product, Finance, Growth and Audit.
+- **AI-assisted engineering.** Refining the Claude agents and skills the team uses every day, and guiding the team on running Claude in loops and on overnight runs.
 
-- **Ringmaster.** A calling platform used by 120 callers to work through 8M+ leads. I built the frontend and part of the backend, including real-time call events from telephony webhooks to the caller's screen over sockets.
-- **Admin consolidation.** Merged three separate admin and ledger apps (plain JS, CRA + TypeScript, and a former Vue app) into one Next.js app with SSR, in two weeks.
-- **Agent workflow for engineers.** Claude-based agents and skills my whole team uses: a TDD agent that writes test cases from the ticket, a Figma-to-UI agent that reuses our component library, an API-integration agent, and a production-support skill. Shared through one context repo.
-- **[Surfacemap](https://surfacemap.cc).** Measures how Claude, GPT, Gemini and Perplexity perceive a brand: 80 LLM calls per run, scored 0 to 100, with timeline and heatmap dashboards. Built as the sole engineer, with background jobs on Upstash Workflow and Stripe billing.
+## Experience
 
-## Earlier work
+**Oro Money** · Engineering Manager (04/2026 – present) · Senior Frontend Engineer (07/2025 – 04/2026)
+- Owned all of Oro's frontend: five web apps and four websites, including the loan-ops admin, the loan ledger and Tenmark's admin.
+- Built the foundation of Ringmaster, a calling platform used by 120 agents across more than 8 million leads, then handed it to the team, who now develop it.
+- Combined three admin apps into one Next.js app with server-side rendering, in two weeks.
+- Set up the Claude agent workflow that turns Linear tickets into tests, builds UI from Figma designs and checks it against live APIs.
 
-- **CC Marketing Group** (Toronto, contract): sole engineer on three SaaS products: Surfacemap, Rategate (QR-based review collection that publishes to Google and Facebook) and Awayme (calendar filling through the Google Calendar and Microsoft Graph APIs).
-- **Humber Research & Innovation** (Toronto): led frontend for a LEGO smart-city research platform, with React dashboards tracking cars in real time over WebSockets.
-- **Oro Money** (Chennai, first stint): one of the first in-house engineers. Migrated the loan ledger from Vue to React + TypeScript and built the component library later apps used.
-- **Zoop.one**: employee #5 and first frontend engineer. Rebuilt the customer and admin portals from Angular to React; the admin served 200+ companies.
-- **life.ai**: built an Angular component library, published on npm as [`@lifeai/la-ngx-library`](https://www.npmjs.com/package/@lifeai/la-ngx-library).
+**CC Marketing Group** · Senior Full-Stack Developer, contract (07/2024 – 04/2026)
+- Only engineer on three production SaaS apps: [Surfacemap](https://surfacemap.cc), which scores how four LLMs perceive a brand; [Rategate](https://rategate.cc), a QR review flow that posts to Google and Facebook; and [Awayme](https://awayme.cc), which fills Google and Outlook calendars.
+
+**Humber Research & Innovation** · Application Developer, contract (02/2024 – 08/2024)
+- Led frontend for a LEGO smart-city research platform, showing live car positions with React, Chart.js and WebSockets.
+
+**Oro Money** · Senior Frontend Developer (04/2022 – 07/2023)
+- One of the first in-house engineers. Migrated the loan ledger from Vue to React and TypeScript, and built the component library later apps used.
+
+**Zoop.One** · Frontend Engineer, SD1 → SD2 (10/2019 – 04/2022)
+- Employee #5 and first frontend engineer. Built the customer and admin portals for 200+ companies, moving both from Angular to React.
+
+**Earlier** · life.ai and Orcaso.io (12/2018 – 10/2019)
+- Built life.ai's open-source Angular component library, [`@lifeai/la-ngx-library`](https://www.npmjs.com/package/@lifeai/la-ngx-library); went from intern to full-time at Orcaso.io.
 
 ## Stack
 
 - **Frontend:** React, Next.js, TypeScript, Redux, Tailwind CSS, Material UI
-- **Backend:** Node.js, Express, PostgreSQL, MongoDB, REST APIs, Stripe, Upstash QStash
-- **AI:** Claude, GPT, Gemini and Perplexity APIs; agents and skills for engineering teams
-- **Testing and delivery:** Jest, React Testing Library, GitHub Actions, Vercel
+- **Backend:** Node.js, Express, PostgreSQL, MongoDB, REST APIs, WebSockets, Stripe
+- **AI:** Claude, GPT, Gemini and Perplexity APIs; Claude Code agents, skills and MCP for engineering workflows
+- **Testing and delivery:** TDD, Jest, React Testing Library, GitHub Actions, Vercel
 
 ## Education
 
-- Post-graduate certificates in Web Development and in AI with Machine Learning, Humber College, Toronto
+- Post-graduate certificates in AI with Machine Learning and in Web Development, Humber College, Toronto
 - B.Tech in Information Technology, SRM University, Chennai
 
 ## Contact
