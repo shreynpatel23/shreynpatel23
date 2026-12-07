@@ -10,25 +10,25 @@ Engineering Manager at Oro Money, based in Gandhinagar, India. I have about 7 ye
 
 ## Experience
 
-**Oro Money** · Engineering Manager (04/2026 – present) · Senior Frontend Engineer (07/2025 – 04/2026)
+**Oro Money** · Engineering Manager (04/2026 to present) · Senior Frontend Engineer (07/2025 to 04/2026)
 - Owned all of Oro's frontend: five web apps and four websites, including the loan-ops admin, the loan ledger and Tenmark's admin.
 - Built the foundation of Ringmaster, a calling platform used by 120 agents across more than 8 million leads, then handed it to the team, who now develop it.
 - Combined three admin apps into one Next.js app with server-side rendering, in two weeks.
 - Set up the Claude agent workflow that turns Linear tickets into tests, builds UI from Figma designs and checks it against live APIs.
 
-**CC Marketing Group** · Senior Full-Stack Developer, contract (07/2024 – 04/2026)
+**CC Marketing Group** · Senior Full-Stack Developer, contract (07/2024 to 04/2026)
 - Only engineer on three production SaaS apps: [Surfacemap](https://surfacemap.cc), which scores how four LLMs perceive a brand; [Rategate](https://rategate.cc), a QR review flow that posts to Google and Facebook; and [Awayme](https://awayme.cc), which fills Google and Outlook calendars.
 
-**Humber Research & Innovation** · Application Developer, contract (02/2024 – 08/2024)
+**Humber Research & Innovation** · Application Developer, contract (02/2024 to 08/2024)
 - Led frontend for a LEGO smart-city research platform, showing live car positions with React, Chart.js and WebSockets.
 
-**Oro Money** · Senior Frontend Developer (04/2022 – 07/2023)
+**Oro Money** · Senior Frontend Developer (04/2022 to 07/2023)
 - One of the first in-house engineers. Migrated the loan ledger from Vue to React and TypeScript, and built the component library later apps used.
 
-**Zoop.One** · Frontend Engineer, SD1 → SD2 (10/2019 – 04/2022)
+**Zoop.One** · Frontend Engineer, SD1 → SD2 (10/2019 to 04/2022)
 - Employee #5 and first frontend engineer. Built the customer and admin portals for 200+ companies, moving both from Angular to React.
 
-**Earlier** · life.ai and Orcaso.io (12/2018 – 10/2019)
+**Earlier** · life.ai and Orcaso.io (12/2018 to 10/2019)
 - Built life.ai's open-source Angular component library, [`@lifeai/la-ngx-library`](https://www.npmjs.com/package/@lifeai/la-ngx-library); went from intern to full-time at Orcaso.io.
 
 ## Stack
