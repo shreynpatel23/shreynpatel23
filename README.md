@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Engineering Manager at Oro Money</b> · Gandhinagar, India<br>
-  About 8 years building web products with React, Next.js and TypeScript, full stack when the work needs it.
+  8 years building web products with React, Next.js and TypeScript, full stack when the work needs it.
 </p>
 
 <p align="center">
